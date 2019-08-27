@@ -10,6 +10,7 @@ An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar 
 - C. H. (hermi_le) https://www.thingiverse.com/thing:3173141 (Anemometer)
 
 Hier meine gesammelten CAD Daten im STL- und STEP Format
+https://www.thingiverse.com/thing:3766177
 
 
 
