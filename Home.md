@@ -1,4 +1,4 @@
-Noch nicht fertig!
+Dieses Wiki ist im Aufbau!
 # Welcome to the HB-UNI-Sen-WEA-Hardware-Instructions Wiki!
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Gesamt%20Projekt.JPG)
