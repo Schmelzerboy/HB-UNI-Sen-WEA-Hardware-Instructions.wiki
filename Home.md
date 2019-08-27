@@ -5,13 +5,15 @@
 Diese Wiki soll erklären wie bei Hardware der HB-UNI-Sen-WEA Wetterstation zusammen gebaut wird.
 
 An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar Namen den ich danke möchte:
-- Jérôme Pecht https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/HB-UNI-Sen-WEA.ino (SW Entwickler)
+
+- Jérôme Pecht https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/HB-UNI-Sen-WEA.ino (SW Entwickler und Erfinder dieser HM Home Brew Station)
 - Alexander https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/PlatineReinert (Plainen Layout)
 - Rob Ward https://www.thingiverse.com/thing:2849562 (Windrichtung / Regenmesser)
 - Erik N https://www.thingiverse.com/thing:2821592 (Sensorstation)
 - C. H. (hermi_le) https://www.thingiverse.com/thing:3173141 (Anemometer)
 
 Hier meine gesammelten CAD Daten im STL- und STEP Format
+
 https://www.thingiverse.com/thing:3766177
 
 
