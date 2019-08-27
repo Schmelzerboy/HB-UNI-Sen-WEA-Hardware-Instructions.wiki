@@ -1,6 +1,6 @@
 # Welcome to the HB-UNI-Sen-WEA-Hardware-Instructions Wiki!
 
-❮img src="images/Gesamt Projekt.JPG" ❯
+![alt text](https://github.com/Schmelzerboy/AskSinPP-Collection-HM-RC-4-Homematic/blob/master/Bild%201.jpg)
 
 Diese Wiki soll erklären wie bei Hardware der HB-UNI-Sen-WEA Wetterstation zusammen gebaut wird.
 
