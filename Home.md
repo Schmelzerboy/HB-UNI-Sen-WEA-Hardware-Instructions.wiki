@@ -2,7 +2,7 @@
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Gesamt%20Projekt.JPG)
 
-Diese Wiki soll erklären wie bei Hardware der HB-UNI-Sen-WEA Wetterstation zusammen gebaut wird.
+Diese Wiki soll erklären wie bei Hardware 3D Druckteile der HB-UNI-Sen-WEA Wetterstation zusammen gebaut wird. Da meine Station etwas anders aufgebaut ist soll dieses Wiki helfen die Station nach zu bauen.
 
 An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar Namen den ich danke möchte:
 
