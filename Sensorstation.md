@@ -12,7 +12,7 @@ Da der Arduino mit 3,3 Volt betrieben wird ist vom Prinzip eine Batterielösung 
 ## Kaufteile
 - Sechkantmuttern 8mal M8 V2A (Rostfrei)
 - Gewindestangen 1mal 1m M8 V2A (Rostfrei)
-- Glasdeckel Einmachglas https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
+- Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 ## Mechanischer 
 Der ganze mechanische Aufbau "Sensorstation Raster" und "Sensorstation MittelteilX6" dienen nur dazu Tropfwasser von den Sensoren zu halten. Das Teil "Sensorstation Dach BME AS" soll zusätzlich Tropfwasser von den AS3935 Blitzdetektor und BME280 Temp-/Feuchte-/Luftdrucksensor fernhalten da diese Sensoren Flach auf dem Bauteil "Sensorstation BME AS" angebracht sind!
 Wichtige diese Sensoren laufen auf dem IC2 Bus. Was der IC2 Bus überhaupt nicht verträgt sind lange Leitungen, deshalb müssen die Leitungen von der Platine so kurz wie möglich gehalten werden (max. 5-6 cm)
