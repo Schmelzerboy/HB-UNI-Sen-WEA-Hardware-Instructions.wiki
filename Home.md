@@ -37,15 +37,18 @@ Materialiste:
 - zwei 5 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
 - 10 NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
 - Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
+- Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 Schrauben:
-- 20 mal M6 Muttern VA 
-- 8 mal M3 Muttern VA
+- 20 mal M6 Muttern VA DIN 934 / ISO 4032
+- 8 mal M3 Muttern VA DIN 934 / ISO 4032
 - 2 mal Sechskan- oder Zylinderschraube M6*30 mm VA
 - 2 mal Sechskan- oder Zylinderschraube M6*40 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*35 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*25 mm VA
 - 8 mal Sechskan- oder Zylinderschraube M3*22 mm VA
-- 1 m Gewindestange M6 VA
+- 1 m Gewindestange M6 VA DIN 975 976 
+- Sechkantmuttern 8mal M8 V2A DIN 934 / ISO 4032 (Rostfrei)
+- Gewindestangen 1m M8 V2A  DIN 975 976 (Rostfrei)
 Hilfsmittel:
 - Silikon
 - ABS / PETG Kleber
