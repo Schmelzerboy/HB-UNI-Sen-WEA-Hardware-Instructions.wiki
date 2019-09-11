@@ -30,8 +30,8 @@ Materialiste:
 - 1x Keramikkondensator 1nF https://de.aliexpress.com/item/665935355.html
 - 10x Reed-Kontakte https://de.aliexpress.com/item/32803902404.html
 - 2x Keramikkondensator 100nF https://de.aliexpress.com/item/32429917283.html
-- etliche Widerstände (Werte bitte dem Schaltplan entnehmen) 100; 10k;100k;2,2k;3,9k; 5,6k; 24k; 8,2k; 64,9k;120k; 16k
-- 1x Mikro-Taster 6*6*5 mm (zum Aktivieren der Anlernfunktion)
+- etliche Widerstände (Werte bitte dem Schaltplan entnehmen) 100; 10k;100k;2,2k;3,9k; 5,6k; 24k; 8,2k; 64,9k;120k; 16k Unter dem Suchbegiff Widerstandssortiment findet Ihr bei Ebay / Ali beste treffer.
+- 1x Mikro-Taster 6*6*5 mm (zum Aktivieren der Anlernfunktion) https://www.ebay.de/itm/20Stk-Neu-6-6-5mm-6-x-6-x-5mm-Momentary-Schalter-Tactile-Micro-Drucktaster/121506022594?hash=item1c4a52c4c2:g:bg0AAMXQEgpTFfd~
 - Platine https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine
 - 4 Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm https://www.ebay.de/itm/10-Stk-IBU-Rillenkugellager-Miniatur-Kugellager-625-ZZ-2Z-5x16x5-mm/283350443856?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - zwei 5 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
