@@ -34,26 +34,26 @@ Materialiste:
 - 1x Mikro-Taster 6*6*5 mm (zum Aktivieren der Anlernfunktion)
 - Platine https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine
 - 4 Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm
-- 5 mm Präzisionswelle
+- zwei 5 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
 - 10 NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
+- Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
+Schrauben:
+- 20 mal M6 Muttern VA 
+- 8 mal M3 Muttern VA
+- 2 mal Sechskan- oder Zylinderschraube M6*30 mm VA
+- 2 mal Sechskan- oder Zylinderschraube M6*40 mm VA
+- 4 mal Sechskan- oder Zylinderschraube M6*35 mm VA
+- 4 mal Sechskan- oder Zylinderschraube M6*25 mm VA
+- 8 mal Sechskan- oder Zylinderschraube M3*22 mm VA
+- 1 m Gewindestange M6 VA
+Hilfsmittel:
+- Silikon
+- ABS / PETG Kleber
 
 
 
 
 
-
-Widerstände
-100
-10k
-100k
-2,2k
-3,9k
-5,6k
-24k
-8,2k
-64,9k
-120k
-16k
 
 
 
