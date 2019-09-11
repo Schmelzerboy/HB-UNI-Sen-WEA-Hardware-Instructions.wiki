@@ -19,23 +19,24 @@ https://www.thingiverse.com/thing:3766177
 
 
 Materialiste:
-- Arduino Pro Mini 3.3V/8MHz 
-* https://de.aliexpress.com/item/32342672626.html
-- CC1101 (868MHz) Funkmodul
-- VEML6070 UV-Sensor
-- BME280 Temp-/Feuchte-/Luftdrucksensor
-- MAX44009 Helligkeitssensor
-- AS3935 Blitzdetektor
-- Regendetektorplatine von Eugen Stall
-- 1x NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. MPSA13
-- 1x Keramikkondensator 1nF
-- 10x Reed-Kontakte
-- 2x Keramikkondensator 100nF
+- Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
+- CC1101 (868MHz) Funkmodul https://de.aliexpress.com/item/32635393463.html
+- VEML6070 UV-Sensor https://de.aliexpress.com/item/32855660001.html
+- BME280 Temp-/Feuchte-/Luftdrucksensor https://de.aliexpress.com/item/32862840576.html
+- MAX44009 Helligkeitssensor https://de.aliexpress.com/item/32831453998.html
+- AS3935 Blitzdetektor https://de.aliexpress.com/item/32878622995.html
+- Regendetektorplatine von Eugen Stall https://www.stall.biz/produkt/regenmelder-sensorplatine
+- 1x NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. MPSA13 https://de.aliexpress.com/item/32403207543.html
+- 1x Keramikkondensator 1nF https://de.aliexpress.com/item/665935355.html
+- 10x Reed-Kontakte https://de.aliexpress.com/item/32803902404.html
+- 2x Keramikkondensator 100nF https://de.aliexpress.com/item/32429917283.html
 - etliche Widerstände (Werte bitte dem Schaltplan entnehmen) 100; 10k;100k;2,2k;3,9k; 5,6k; 24k; 8,2k; 64,9k;120k; 16k
 - 1x Mikro-Taster 6*6*5 mm (zum Aktivieren der Anlernfunktion)
-- Platine
+- Platine https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine
 - 4 Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm
-- 10 NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER
+- 5 mm Präzisionswelle
+- 10 NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
+
 
 
 
