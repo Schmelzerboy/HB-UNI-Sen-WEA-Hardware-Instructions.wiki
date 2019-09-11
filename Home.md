@@ -19,7 +19,8 @@ https://www.thingiverse.com/thing:3766177
 
 
 Materialiste:
-- Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
+- Arduino Pro Mini 3.3V/8MHz 
+https://de.aliexpress.com/item/32342672626.html
 - CC1101 (868MHz) Funkmodul
 - VEML6070 UV-Sensor
 - BME280 Temp-/Feuchte-/Luftdrucksensor
