@@ -49,7 +49,6 @@ Schrauben:
 - 1 m Gewindestange M6 VA DIN 975 976 
 - Sechkantmuttern 8mal M8 V2A DIN 934 / ISO 4032 (Rostfrei)
 - Gewindestangen 1m M8 V2A  DIN 975 976 (Rostfrei)
-Hilfsmittel:
 - Silikon
 - ABS / PETG Kleber
 
