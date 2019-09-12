@@ -26,7 +26,7 @@ Materialiste:
 - 1 mal MAX44009 Helligkeitssensor https://de.aliexpress.com/item/32831453998.html
 - 1 mal AS3935 Blitzdetektor https://de.aliexpress.com/item/32878622995.html
 - 1 mal Regendetektorplatine von Eugen Stall https://www.stall.biz/produkt/regenmelder-sensorplatine
-- 1 mal 1x NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. MPSA13 https://de.aliexpress.com/item/32403207543.html
+- 1 mal NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. MPSA13 https://de.aliexpress.com/item/32403207543.html
 - 1 mal Keramikkondensator 1nF https://de.aliexpress.com/item/665935355.html
 - 10 mal Reed-Kontakte https://de.aliexpress.com/item/32803902404.html
 - 2 mal Keramikkondensator 100nF https://de.aliexpress.com/item/32429917283.html
