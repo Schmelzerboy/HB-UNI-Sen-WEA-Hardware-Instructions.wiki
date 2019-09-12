@@ -50,6 +50,7 @@ Schrauben:
 - 4 mal Sechskan- oder Zylinderschraube M3*25 mm VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Rostfrei)
+- 2 mal ELB/8 Einlegebuchsen Herstellernummer: 87701060https://www.shop-sis.de/87701060-murrplastik-elb-8-einlegebuchse.html
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
 - 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler  
