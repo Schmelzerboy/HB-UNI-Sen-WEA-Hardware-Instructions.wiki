@@ -40,17 +40,20 @@ Materialiste:
 - Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 Schrauben:
 - 20 mal M6 Muttern VA DIN 934 / ISO 4032
-- 8 mal M3 Muttern VA DIN 934 / ISO 4032
+- 12 mal M3 Muttern VA DIN 934 / ISO 4032
+- 8 mal M8 Muttern VA DIN 934 / ISO 4032
 - 2 mal Sechskan- oder Zylinderschraube M6*30 mm VA
 - 2 mal Sechskan- oder Zylinderschraube M6*40 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*35 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*25 mm VA
 - 8 mal Sechskan- oder Zylinderschraube M3*22 mm VA
+- 4 mal Sechskan- oder Zylinderschraube M3*25 mm VA
 - 1 m Gewindestange M6 VA DIN 975 976 
 - Sechkantmuttern 8mal M8 V2A DIN 934 / ISO 4032 (Rostfrei)
 - Gewindestangen 1m M8 V2A  DIN 975 976 (Rostfrei)
 - Silikon
 - ABS / PETG Kleber
+- 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler  
 
 
 
