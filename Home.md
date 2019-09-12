@@ -42,12 +42,14 @@ Schrauben:
 - 20 mal M6 Muttern VA DIN 934 / ISO 4032
 - 12 mal M3 Muttern VA DIN 934 / ISO 4032
 - 8 mal M8 Muttern VA DIN 934 / ISO 4032
+- 1 mal M4 Muttern VA DIN 934 / ISO 4032
 - 2 mal Sechskan- oder Zylinderschraube M6*30 mm VA
 - 2 mal Sechskan- oder Zylinderschraube M6*40 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*35 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M6*25 mm VA
 - 8 mal Sechskan- oder Zylinderschraube M3*22 mm VA
 - 4 mal Sechskan- oder Zylinderschraube M3*25 mm VA
+- 1 mal Sechskan- oder Zylinderschraube M4*42 mm VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Rostfrei)
 - 2 mal ELB/8 Einlegebuchsen Herstellernummer: 87701060 https://www.shop-sis.de/87701060-murrplastik-elb-8-einlegebuchse.html
