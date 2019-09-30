@@ -55,7 +55,9 @@ Schrauben:
 - 2 mal ELB/8 Einlegebuchsen Herstellernummer: 87701060 https://www.shop-sis.de/87701060-murrplastik-elb-8-einlegebuchse.html
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
-- 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler  
+- 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
+Optional Stecker "Molex"
+- https://www.reichelt.de/?ACTION=20&AWKID=1626321 
 
 
 
