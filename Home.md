@@ -56,6 +56,7 @@ Schrauben:
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
 - 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
+
 Optional Stecker "Molex"
 - https://www.reichelt.de/?ACTION=20&AWKID=1626321 
 
