@@ -58,7 +58,10 @@ Schrauben:
 - 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
 
 Optional Stecker "Molex"
-- https://www.reichelt.de/my/1627102
+- https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
+
+Alternativ Dupont Stecker:
+- https://www.amazon.de/Female-Female-Male-Female-Male-Male-Steckbr%C3%BCcken-Drahtbr%C3%BCcken-bunt/dp/B01EV70C78/ref=sr_1_2_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=dupont+stecker+set+male&qid=1570089865&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzT01NRVNQVERPRTROJmVuY3J5cHRlZElkPUEwNzY0NjU1M1VPUVdHT0tCQUVISiZlbmNyeXB0ZWRBZElkPUEwOTUyNDE3TkIzTVdSMzk0VkFEJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==
 
 
 
