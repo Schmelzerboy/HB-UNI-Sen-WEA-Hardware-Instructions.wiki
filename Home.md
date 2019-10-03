@@ -39,16 +39,17 @@ Materialiste:
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 Schrauben:
-- 20 mal M6 Muttern VA DIN 934 / ISO 4032
-- 12 mal M3 Muttern VA DIN 934 / ISO 4032
-- 8 mal M8 Muttern VA DIN 934 / ISO 4032
+- 30 mal M6 Muttern VA DIN 934 / ISO 4032
+- 35 mal M3 Muttern VA DIN 934 / ISO 4032
+- 10 mal M8 Muttern VA DIN 934 / ISO 4032
 - 1 mal M4 Muttern VA DIN 934 / ISO 4032
-- 2 mal Sechskan- oder Zylinderschraube M6*30 mm VA
-- 2 mal Sechskan- oder Zylinderschraube M6*40 mm VA
-- 4 mal Sechskan- oder Zylinderschraube M6*35 mm VA
-- 4 mal Sechskan- oder Zylinderschraube M6*25 mm VA
-- 8 mal Sechskan- oder Zylinderschraube M3*25 mm VA
-- 4 mal Sechskan- oder Zylinderschraube M3*25 mm VA
+- 10 mal Sechskan- oder Zylinderschraube M6*20 mm VA
+- 10 mal Sechskan- oder Zylinderschraube M6*25 mm VA
+- 8 mal Sechskan- oder Zylinderschraube M6*30 mm VA
+- 2 mal Sechskan- oder Zylinderschraube M6*35 mm VA
+- 6 mal Sechskan- oder Zylinderschraube M3*8 mm VA
+- 25 mal Sechskan- oder Zylinderschraube M3*20 mm VA
+- 4 mal Sechskan- oder Zylinderschraube M3*40 mm VA
 - 1 mal Sechskan- oder Zylinderschraube M4*45 mm VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Rostfrei)
