@@ -43,6 +43,7 @@ Schrauben:
 - 35 mal M3 Muttern VA DIN 934 / ISO 4032
 - 10 mal M8 Muttern VA DIN 934 / ISO 4032
 - 1 mal M4 Muttern VA DIN 934 / ISO 4032
+- 2 mal M4 Unterlegscheiben VA
 - 10 mal Sechskan- oder Zylinderschraube M6*20 mm VA
 - 10 mal Sechskan- oder Zylinderschraube M6*25 mm VA
 - 8 mal Sechskan- oder Zylinderschraube M6*30 mm VA
