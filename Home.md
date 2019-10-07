@@ -34,14 +34,14 @@ Materialiste:
 - 1 mal Mikro-Taster 6/6/5 mm (zum Aktivieren der Anlernfunktion) https://www.ebay.de/itm/20Stk-Neu-6-6-5mm-6-x-6-x-5mm-Momentary-Schalter-Tactile-Micro-Drucktaster/121506022594?hash=item1c4a52c4c2:g:bg0AAMXQEgpTFfd~
 - 1 mal Platine https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine
 - 4 mal  Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm https://www.ebay.de/itm/10-Stk-IBU-Rillenkugellager-Miniatur-Kugellager-625-ZZ-2Z-5x16x5-mm/283350443856?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
-- 2 mal  5*60 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
+- 3 mal  5*60 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
 - 10 mal NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 Schrauben:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 35 mal M3 Muttern VA DIN 934 / ISO 4032
-- 10 mal M8 Muttern VA DIN 934 / ISO 4032
+- 8 mal M8 Muttern VA DIN 934 / ISO 4032
 - 1 mal M4 Muttern VA DIN 934 / ISO 4032
 - 2 mal M4 Unterlegscheiben VA
 - 8 mal M8 Unterlegscheiben VA
@@ -55,7 +55,7 @@ Schrauben:
 - 1 mal Sechskan- oder Zylinderschraube M4*45 mm VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Rostfrei)
-- 2 mal ELB/8 Einlegebuchsen Herstellernummer: 87701060 https://www.shop-sis.de/87701060-murrplastik-elb-8-einlegebuchse.html
+
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
 - 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
