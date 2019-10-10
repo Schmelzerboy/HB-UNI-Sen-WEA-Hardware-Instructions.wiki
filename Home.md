@@ -46,8 +46,7 @@ Schrauben:
 - 1 mal M4 Muttern VA DIN 934 / ISO 4032
 - 2 mal M4 Unterlegscheiben VA
 - 8 mal M8 Unterlegscheiben VA
-- 10 mal Sechskan- oder Zylinderschraube M6*20 mm VA
-- 10 mal Sechskan- oder Zylinderschraube M6*25 mm VA
+- 20 mal Sechskan- oder Zylinderschraube M6*25 mm VA
 - 8 mal Sechskan- oder Zylinderschraube M6*30 mm VA
 - 2 mal Sechskan- oder Zylinderschraube M6*35 mm VA
 - 6 mal Sechskan- oder Zylinderschraube M3*8 mm VA
@@ -66,6 +65,8 @@ Optional Stecker "Molex"
 
 Alternativ Dupont Stecker:
 - https://www.reichelt.de/my/1627121
+
+
 
 
 
