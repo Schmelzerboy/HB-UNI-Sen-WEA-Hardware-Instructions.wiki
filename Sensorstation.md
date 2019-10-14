@@ -1,6 +1,7 @@
 # Sensorstation
 
-![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation.JPG)
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation.jpg)
+
 
 Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem Arduino und dem Funkmodul verbaut so wie folgende Sensoren:
 - VEML6070 UV-Sensor
