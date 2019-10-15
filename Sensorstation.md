@@ -29,6 +29,8 @@ Schraubenliste für die Sensorstation:
 Glasdeckel und TPU Dichtung muss absolut fest sitzen. Als Dichtung kann man alternativ Silikon verwenden, allerdings ist ist dann eine Demontage der Deckels schwierig. 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Glasdeckel.jpg)
 
+Falls für die Dichtung kein Silikon verwendet wurde sollte der Decke von Innen mit Heißkleber gesichert werden. 
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Glasdeckel%20sichern.jpg)
 
 
 ## Montage M8 Gewindestangen
