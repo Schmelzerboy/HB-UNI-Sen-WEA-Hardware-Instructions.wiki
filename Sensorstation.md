@@ -26,5 +26,6 @@ Schraubenliste für die Sensorstation:
 2. Da der Arduino mit 3,3 Volt betrieben wird ist vom Prinzip eine Batterielösung möglich. Allerdings ist das Regenmodul von Stall.biz beheizt! Hier macht ein Batteriebetrieb keinen Sinn mehr! Deshalb sollte die Station mit einem Netzteil betrieben werden. Bei Amazon / Ebay gibt ein Steckernetzteil 3V DC 600mA IP44 (für Außen geeignet). Da ich das Teil nicht kenne werde ich an dieser Stelle auch keines Empfehlen! Ich bitte das zu entschuldigen aber an 230V Installation dürfen nur Elektrofachkräfte arbeiten! 
 
 # Montage M8 Gewindestangen
-M8 Mutter in Sensorstation Top einpressen. Die M8 Muttern sollten fest sitzen! Die M8 Muttern kann man zusätzlich einkleben
+M8 Mutter in das Teil "Sensorstation Top.STL" einpressen. Die M8 Muttern sollten fest sitzen! Die M8 Muttern kann man zusätzlich einkleben. Gewindestangen bis zu Anschlag eindrehen. Gewindestange ist mit Schraubensicherung zu sichern.
+
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation%20Montage%20Deckel.jpg)
