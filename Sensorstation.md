@@ -17,7 +17,7 @@ Schraubenliste für die Sensorstation:
 - 4 mal M8 *115 mm Gewindestangen
 - 8 mal M8 Muttern
 - 1 mal M6 *80 mm Gewindestange
-- 6 mal M6 Muttern
+- 10 mal M6 Muttern
 - 4 mal M3 *40 mm Zylinderschrauben 
 - 4 mal M3 Muttern
 
