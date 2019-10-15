@@ -12,6 +12,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - BME280 Temp-/Feuchte-/Luftdrucksensor
 - MAX44009 Helligkeitssensor
 - AS3935 Blitzdetektor
+
 Schraubenliste für die Sensorstation:
 - 4 mal M8 *115 mm Gewindestangen
 - 8 mal M8 Muttern
