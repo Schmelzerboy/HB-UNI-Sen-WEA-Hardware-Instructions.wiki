@@ -37,3 +37,7 @@ Falls für die Dichtung kein Silikon verwendet wurde sollte der Decke von Innen 
 M8 Mutter in das Teil "Sensorstation Top.STL" einpressen. Die M8 Muttern sollten fest sitzen! Die M8 Muttern kann man zusätzlich einkleben. Gewindestangen bis zu Anschlag eindrehen. Gewindestange ist mit Schraubensicherung zu sichern.
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation%20Montage%20Deckel.jpg)
+
+## Montage M6 Schrauben Bottom
+M6 Schrauben im Teil "Sensorstation Bottom.stl" sollten gegen herausfallen mit Heißkleber gesichert werden. Die die Sensorstation später zusammen gebaut kommt man an diese Schrauben schlecht hin.  
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Schrauben%20montage.jpg)
