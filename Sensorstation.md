@@ -2,7 +2,7 @@
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation.jpg)
 
-Hier die Aufnahme für die Platine:
+Hier die Aufnahme für die Platine, M3 Schrauben am besten einkleben damit sie nicht heraus fallen:
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose.jpg)
 
@@ -41,3 +41,6 @@ M8 Mutter in das Teil "Sensorstation Top.STL" einpressen. Die M8 Muttern sollten
 ## Montage M6 Schrauben Sensorstation_Bottom.stl
 M6 Schrauben im Teil "Sensorstation Bottom.stl" sollten gegen herausfallen mit Heißkleber gesichert werden. Die die Sensorstation später zusammen gebaut kommt man an diese Schrauben schlecht hin.  
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Schrauben%20montage.jpg)
+
+## Aufbau Platinendose
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose%20Aufbau.jpg)
