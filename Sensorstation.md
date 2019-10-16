@@ -52,3 +52,7 @@ M6 Muttern nicht zu fest anziehen.
 - zwischen den Bauteilen Sensorstation_BME_AS und Sensorstation_Dach_BME_AS sollte 1 mm Abstand seine siehe blauer Pfeil 
 - in dem Teil Sensorstation_Platinengrund mussen die Kabelduchführungen 15 mm eingebaut werden siehe roter Pfeil
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dach.jpg)
+
+## Zusammenbau Sensorstation
+
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/zusammwnbau%20sensorstation.jpg)
