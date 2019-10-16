@@ -38,6 +38,6 @@ M8 Mutter in das Teil "Sensorstation Top.STL" einpressen. Die M8 Muttern sollten
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation%20Montage%20Deckel.jpg)
 
-## Montage M6 Schrauben Bottom
+## Montage M6 Schrauben Sensorstation_Bottom.stl
 M6 Schrauben im Teil "Sensorstation Bottom.stl" sollten gegen herausfallen mit Heißkleber gesichert werden. Die die Sensorstation später zusammen gebaut kommt man an diese Schrauben schlecht hin.  
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Schrauben%20montage.jpg)
