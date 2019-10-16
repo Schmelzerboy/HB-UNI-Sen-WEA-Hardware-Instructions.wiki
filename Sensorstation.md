@@ -43,4 +43,8 @@ M6 Schrauben im Teil "Sensorstation Bottom.stl" sollten gegen herausfallen mit H
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Schrauben%20montage.jpg)
 
 ## Aufbau Platinendose
+M6 Muttern nicht zu fest anziehen.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose%20Aufbau.jpg)
+
+- zwischen den Bauteilen Sensorstation_BME_AS und Sensorstation_Dach_BME_AS sollte 1 mm Abstand seine siehe blauer Pfeil 
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dach.jpg)
