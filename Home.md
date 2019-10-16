@@ -62,6 +62,7 @@ Schrauben:
 
 Optional Stecker "Molex"
 - https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
+
 Alternativ bei Ali gefunden:
 https://de.aliexpress.com/item/33032589428.html?mb=Y2QGeKl0yK3JB7e&srcSns=Copy%20to%20Clipboard&tid=white_backgroup_101&tt=sns_Copy&fbclid=IwAR1G5CyZgQvJbKtaSfkIe18sN0LtM_rao0Ge65DguKuInVnUIWajtK8WqwA&aff_platform=default&cpt=1571255775828&templateId=white_backgroup_101&platform=AE&sk=BtzemWmU&aff_trace_key=2bca817de78e44f19c3c06bd4ee4c6f3-1571255775828-07375-BtzemWmU&businessType=ProductDetail&terminal_id=0aa15a06a0f247559d17827ff183d7a0
 
