@@ -9,6 +9,11 @@ Materialliste für das Anemometer:
 - 4 Sechskankschrauben M3
 - 4 Zylinderschrauben M3*25 mm
 - Spanplattenschraube VA
+
 bei einem Kugellager
 - Welle 5*27mm
 - Kugellager 625ZZ
+
+bei zwei Kugellager
+- Welle 5*40mm
+- zwei Kugellager 625ZZ
