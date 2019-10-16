@@ -54,5 +54,5 @@ M6 Muttern nicht zu fest anziehen.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dach.jpg)
 
 ## Zusammenbau Sensorstation
-
+M8 Schrauben sind mit schraubenkleber zu sichern, Schrauben nicht auf Blockschrauben da die M8 Schauben alles zerqutschen. 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/zusammwnbau%20sensorstation.jpg)
