@@ -8,7 +8,7 @@ Diese Wiki soll erklären wie bei Hardware 3D Druckteile der HB-UNI-Sen-WEA Wett
 An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar Namen den ich danke möchte:
 
 - Jérôme Pech https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki (SW Entwickler und Erfinder dieser HM Home Brew Station)
-- Alexander https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/PlatineReinert (Plainen Layout)
+- Alexander https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine (Plainen Layout)
 - Rob Ward https://www.thingiverse.com/thing:2849562 (Windrichtung / Regenmesser)
 - Erik N https://www.thingiverse.com/thing:2821592 (Sensorstation)
 - C. H. (hermi_le) https://www.thingiverse.com/thing:3173141 (Anemometer)
