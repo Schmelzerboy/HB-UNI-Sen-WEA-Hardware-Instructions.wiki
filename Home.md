@@ -5,6 +5,8 @@ Dieses Wiki ist im Aufbau!
 
 Diese Wiki soll erklären wie bei Hardware 3D Druckteile der HB-UNI-Sen-WEA Wetterstation zusammen gebaut wird. Da meine Station etwas anders aufgebaut ist soll dieses Wiki helfen die Station nach zu bauen.
 
+
+
 An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar Namen den ich danke möchte:
 
 - Jérôme Pech https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki (SW Entwickler und Erfinder dieser HM Home Brew Station)
@@ -16,6 +18,9 @@ An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar 
 Hier meine gesammelten CAD Daten im STL- und STEP Format
 
 https://www.thingiverse.com/thing:3766177
+
+Oder hier auf Github:
+https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions
 
 
 Materialiste:
