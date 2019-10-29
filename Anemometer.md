@@ -23,12 +23,12 @@ bei zwei Kugellager
 - zwei Kugellager 625ZZ
 
 ## Lager auf Welle ziehen
-Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Dehalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
+Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
  
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Welle%20schleifen.jpg)
 
 Bei der Version mit zwei Lager muss der vordere Teil der Welle auf 4.99mm abgeschliffen werden so das die das Lager leicht schiebend auf der Welle bewegen lässt.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Obere%20Welle%20schleiffen.jpg)
 
-Das Festlager sollte stramm auf der Welle sitzen. Meiner Meinung nach kann man am leichtesten das Lager mit einem Schraubstock auf die Welle ziehen. Es ist nur darauf zu achten das die Welle im rechten Winkel zu Lager steht.
+Das Festlager (unten) sollte stramm auf der Welle sitzen. Meiner Meinung nach kann man am leichtesten das Lager mit einem Schraubstock auf die Welle ziehen. Es ist nur darauf zu achten das die Welle im rechten Winkel zu Lager steht.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/lager%20einpressen.jpg)
