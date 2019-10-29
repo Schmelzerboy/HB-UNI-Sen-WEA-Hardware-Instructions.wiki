@@ -45,6 +45,7 @@ Materialiste:
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 2 mal Gleitlager 5*8*5 https://www.ebay.at/itm/Sinterbronze-Buchse-5-x-8-x-5mm-Gleitlager-fur-5mm-Welle-5-8x5-Zylinderlager/142319813112?hash=item2122ec01f8:g:CYkAAOSwOgdYpfWW
+- 2 mal Stellringe 5 mm https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-DIN914-von-4-bis-40-mm-VA/282866674280?hash=item41dc2aea68:m:m1aKgvY2-F00nnQiwdSNnrg
 Schrauben:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 35 mal M3 Muttern VA DIN 934 / ISO 4032
