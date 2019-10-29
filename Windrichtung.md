@@ -31,7 +31,7 @@ Der vordere Teil der Welle muss auf 4.99mm abgeschliffen werden so das die das L
 Das Festlager (unten) sollte stramm auf der Welle sitzen. Meiner Meinung nach kann man am leichtesten das Lager mit einem Schraubstock auf die Welle ziehen. Es ist nur darauf zu achten das die Welle im rechten Winkel zu Lager steht.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/lager%20einpressen.jpg)
 
-# Aufsetzen der Windfahne
+- Aufsetzen der Windfahne
 Wenn die untere Kante der Windfahne mit den untersten Ring in einer Flucht sind dann ist die Windfahe / Stator ca. 1 mm weit entfernt. Siehe roter Pfeil
   
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Windrichtung%20aufziehen.jpg)
