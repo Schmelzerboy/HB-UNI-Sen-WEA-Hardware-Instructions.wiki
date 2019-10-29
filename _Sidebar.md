@@ -7,3 +7,5 @@
 * [Anemometer](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer)
 
 * [Windrichtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung)
+
+* [Regenmengenmesser](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser)
