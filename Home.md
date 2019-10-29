@@ -17,7 +17,7 @@ An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar 
 
 Hier meine gesammelten CAD Daten im STL- und STEP Format
 
-https://www.thingiverse.com/thing:3766177
+https://www.thingiverse.com/thing:3945121
 
 Oder hier auf Github:
 
