@@ -32,3 +32,8 @@ Bei der Version mit zwei Lager muss der vordere Teil der Welle auf 4.99mm abgesc
 
 Das Festlager (unten) sollte stramm auf der Welle sitzen. Meiner Meinung nach kann man am leichtesten das Lager mit einem Schraubstock auf die Welle ziehen. Es ist nur darauf zu achten das die Welle im rechten Winkel zu Lager steht.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/lager%20einpressen.jpg)
+
+## Rotor auf Welle pressen
+Die Wandlinen am Stator markieren die Einpresstiefe des Rotors auf dem Stator. Ist die Unterseite des Rotors bündig mit dem letzen Ring des Stator (Siehe schwarzer Pfeil) sollte die Einpresstiefe erreicht werden.
+
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer%20sitzt.jpg)
