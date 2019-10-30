@@ -9,3 +9,5 @@
 * [Windrichtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung)
 
 * [Regenmengenmesser](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser)
+
+* [Regenmodul (Stall.biz)](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
