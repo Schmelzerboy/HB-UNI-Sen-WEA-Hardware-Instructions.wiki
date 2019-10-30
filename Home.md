@@ -15,7 +15,7 @@ An diesem Projekt haben viele Bastler / Entwickler mit gearbeitet hier ein paar 
 - Erik N https://www.thingiverse.com/thing:2821592 (Sensorstation)
 - C. H. (hermi_le) https://www.thingiverse.com/thing:3173141 (Anemometer)
 
-Hier meine gesammelten CAD Daten im STL- und STEP Format
+Hier meine gesammelten CAD Daten im STL Format
 
 https://www.thingiverse.com/thing:3945121
 
