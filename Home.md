@@ -23,6 +23,9 @@ Oder hier auf Github:
 
 https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions
 
+Falls es fragen zur Station (Mechanik/SW/Montage)  gibt bitte hier stellen:
+
+https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
 Materialiste:
 - 1 mal Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
