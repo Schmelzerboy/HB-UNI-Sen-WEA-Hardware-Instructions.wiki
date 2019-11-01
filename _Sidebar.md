@@ -12,4 +12,4 @@
 
 * [Regenmodul (Stall.biz)](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
 
-* [Anbauteile](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anbauteile.JPG)
+* [Anbauteile](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile.JPG)
