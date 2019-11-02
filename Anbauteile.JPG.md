@@ -14,7 +14,7 @@
 
 
 Materialliste für das Regenmengenmesser:
-- 12 Muttern M6
+- 14 Muttern M6
 - 2 mal Zylinder/Sechskantschraube M6*30 
 - 2 mal Zylinder/Sechskantschraube M6*35
 - 8 mal Zylinder/Sechskantschraube M6*25
