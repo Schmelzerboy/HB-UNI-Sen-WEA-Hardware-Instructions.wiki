@@ -10,9 +10,9 @@ Anemometer Stator D12 = gedacht für ein 12 mm Rohr
 Anemometer Stator D16 = gedacht für ein 16 mm Rohr
 
 Materialliste für das Anemometer:
-- 4 Sechskankschrauben M3
+- 4 Muttern M3
 - 4 Zylinderschrauben M3*25 mm
-- Spanplattenschraube VA
+- 2 Spanplattenschraube 3*12 VA
 
 bei einem Kugellager
 - Welle 5*27mm
