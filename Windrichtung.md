@@ -8,9 +8,9 @@ Windrichtung Stator D12 = gedacht für ein 12 mm Rohr
 Windrichtung Stator D16 = gedacht für ein 16 mm Rohr
 
 Materialliste für das Windrichtung:
-- 4 Sechskankschrauben M3
+- 4 Muttern M3
 - 4 Zylinderschrauben M3*25 mm
-- Spanplattenschraube VA
+- 3 Spanplattenschraube 3*12 mm VA
 
 bei einem Kugellager
 - Welle 5*52mm
