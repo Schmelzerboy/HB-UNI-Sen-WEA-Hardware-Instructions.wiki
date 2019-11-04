@@ -10,6 +10,9 @@ Materialliste für das Regenmengenmesser:
 - 2 Gleitlager Sinterbronze
 - 2 Stellringe 5 mm
 - 2 Spanplattenschrauben 3*12 mm
+- 2 mal Gleitlager 585 Sinterbronze
+- 1 Neodyn Magnet
+- 1 Reedkontakt  
 
 ## 3D Teile
 - 20_Regenmesser base.stl
