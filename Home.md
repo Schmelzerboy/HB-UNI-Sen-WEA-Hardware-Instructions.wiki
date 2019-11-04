@@ -100,7 +100,7 @@ Optional Unterlegscheiben alles in VA
 - 2 mal 12/16*150 Rohr
 - 2 mal 12/16*200 Rohr
 
-## Hilfmittel
+## Hilfsmittel
 - 1,5 KG Filament ABS / ASA / PETG Weiss
 - Schleifpapier 180er / 400er / 600er 
 - Heißkleber
