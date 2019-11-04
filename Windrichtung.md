@@ -20,6 +20,12 @@ bei zwei Kugellager
 - Welle 5*40mm
 - zwei Kugellager 625ZZ
 
+## 3D Teile
+- 40_Windrichtung D12 Stator.stl
+- 41_Windrichtung D16 Stator.stl
+- 42_Windrichtung Deckel.stl
+- 43_Windrichtung Fahne.stl
+
 ## Lager auf Welle ziehen
 Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
  
