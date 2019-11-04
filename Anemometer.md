@@ -54,3 +54,8 @@ Das Festlager (unten) sollte stramm auf der Welle sitzen. Meiner Meinung nach ka
 Die Wandlinen am Stator markieren die Einpresstiefe des Rotors auf dem Stator. Ist die Unterseite des Rotors bündig mit dem letzen Ring des Stator (Siehe schwarzer Pfeil) sollte die Einpresstiefe erreicht werden.
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer%20sitzt.jpg)
+
+## Verkabelung
+Reedkontakt so biegen er in di Ausspartung passt dann anlöten. Reedkontakt fest kleben
+
+![alt text](![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer%20sitzt.jpg))
