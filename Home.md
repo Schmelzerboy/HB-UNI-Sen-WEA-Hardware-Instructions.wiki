@@ -102,6 +102,7 @@ Optional Unterlegscheiben alles in VA
 
 ## Hilfsmittel
 - 1,5 KG Filament ABS / ASA / PETG Weiss
+- 30 g TPU Filament
 - Schleifpapier 180er / 400er / 600er 
 - Heißkleber
 - Silikon
