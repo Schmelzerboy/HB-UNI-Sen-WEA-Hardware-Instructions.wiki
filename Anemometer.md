@@ -26,7 +26,7 @@ bei zwei Kugellager
 - 12_Anemometer Cup x3.stl
 - 13_Anemometer Deckel.stl
 - 14_Anemometer Deckelrotor.stl
-- ## 15_Anemometer Rotor.stl
+_- 15_Anemometer Rotor.stl_
 
 ## Lager auf Welle ziehen
 Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
