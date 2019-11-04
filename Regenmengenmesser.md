@@ -11,3 +11,10 @@ Materialliste für das Regenmengenmesser:
 - 2 Stellringe 5 mm
 - 2 Spanplattenschrauben 3*12 mm
 
+## 3D Teile
+- 20_Regenmesser base.stl
+- 21_Regenmesser Trichter.stl
+- 22_Regenmesser Wippe.stl (X)
+
+(X) = sollte mit Support gedruckt werden
+
