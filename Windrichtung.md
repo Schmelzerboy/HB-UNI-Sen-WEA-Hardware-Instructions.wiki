@@ -48,6 +48,6 @@ Das Festlager (unten) sollte stramm auf der Welle sitzen. Meiner Meinung nach ka
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/lager%20einpressen.jpg)
 
 ## Aufsetzen der Windfahne
-Wenn die untere Kante der Windfahne mit den untersten Ring in einer Flucht sind dann ist die Windfahe / Stator ca. 1 mm weit entfernt. Siehe roter Pfeil
+Wenn die untere Kante der Windfahne mit den untersten Ring in einer Flucht sind dann ist die Windfahe / Stator ca. 2 mm weit entfernt. Siehe roter Pfeil
   
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Windrichtung%20aufziehen.jpg)
