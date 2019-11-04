@@ -70,38 +70,41 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
 
-Muttern alles in VA:
+# Muttern alles in VA:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 28 mal M3 Muttern VA DIN 934 / ISO 4032
 - 8 mal M8 Muttern VA DIN 934 / ISO 4032
 
-Schrauben alles in VA
+# Schrauben alles in VA
 - 24 mal Zylinderschraube M3*25 mm VA
 - 4 mal Zylinderschraube M3*40 mm VA
 - 8 mal Zylinderschraube M6*25 mm VA
 - 6 mal Zylinderschraube M6*30 mm VA
 - 6 mal Zylinderschraube M6*35 mm VA
 
-Gewindestangen alles in VA
+# Gewindestangen alles in VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 80 mm)
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x115 mm)
 
-Spanplattenschrauben alles in VA
+# Spanplattenschrauben alles in VA
 - 4 mal 2,5*20 
 - 8 mal 3*12 mm
 
-Optional Unterlegscheiben alles in VA
+# Optional Unterlegscheiben alles in VA
 - 28 mal M3 Unterlegscheiben VA
 - 30 mal M6 Unterlegscheiben VA
 
-
-- Silikon
-- ABS / PETG Kleber (Uhu Plus oder ähnliches)
+# Rohre ALU oder VA 12 mm Alternativ 16 mm Durchmesser
 - 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
 
+# Hilfmittel
+- Schleifpapier
+- Heißkleber
+- Silikon
+- ABS / PETG Kleber (Uhu Plus oder ähnliches)
 
-Alternativ Dupont Stecker:
-- https://www.reichelt.de/my/1627121
+
+
 
 
 
