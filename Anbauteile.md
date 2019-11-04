@@ -29,6 +29,10 @@
 - 10_Anbauteil Strebe D12 x4.stl (X)
 - 11_Anbauteil Strebe D16 x4.stl (X)
 
+(X) = sollte mit Support gedruckt werden
+
+D12 = 12 mm Rohr D16 = 16 mm Rohr
+
 
 
 
