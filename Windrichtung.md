@@ -30,6 +30,10 @@ bei zwei Kugellager
 
 D12 = 12 mm Rohr D16 = 16 mm Rohr
 
+## Nachbohren Stator
+Nachdem die meisten 3D Drucker gerade Bohrungen immer zu klein drucken sollte der Durchmesser 12/16 mm mit einem Forstnerbohrer auf Nennmaß aufgebohrt werden.
+
+
 ## Lager auf Welle ziehen
 Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
  
