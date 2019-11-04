@@ -20,7 +20,7 @@ bei zwei Kugellager
 - Welle 5*40mm
 - zwei Kugellager 625ZZ
 
-## 3D Teile
+## 3D Teile Achtung pro Station wird nur einmal je ein Stator + Rotor benötigt!
 - 40_Windrichtung D12 Stator.stl (X)
 - 41_Windrichtung D16 Stator.stl (X)
 - 42_Windrichtung Deckel.stl
@@ -28,8 +28,7 @@ bei zwei Kugellager
 
 (X) = sollte Support gedruckt werden
 
-D12 = 12 mm Rohr
-D16 = 16 mm Rohr
+D12 = 12 mm Rohr D16 = 16 mm Rohr
 
 ## Lager auf Welle ziehen
 Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
