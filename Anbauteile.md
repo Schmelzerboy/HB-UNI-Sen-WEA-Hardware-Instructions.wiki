@@ -13,7 +13,7 @@
 
 
 
-## Materialliste für das Regenmengenmesser:
+## Materialliste für das Anbauteile:
 
 - 12 Muttern M6
 - 2 mal Zylinder/Sechskantschraube M6*30 
