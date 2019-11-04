@@ -23,7 +23,7 @@ Oder hier auf Github:
 
 https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions
 
-Falls es fragen zur Station (Mechanik/SW/Montage)  gibt bitte hier stellen:
+Falls es fragen zur Station (Mechanik/SW/Montage) gibt, bitte hier stellen:
 
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
@@ -100,7 +100,8 @@ Optional Unterlegscheiben alles in VA
 - 2 mal 12/16*200 Rohr
 
 # Hilfmittel
-- Schleifpapier
+- 1,5 KG Filament ABS / ASA / PETG Weiss
+- Schleifpapier 180er / 400er / 600er 
 - Heißkleber
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
