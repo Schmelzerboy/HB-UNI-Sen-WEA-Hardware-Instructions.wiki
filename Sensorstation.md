@@ -23,6 +23,17 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - 4 mal M3 *40 mm Zylinderschrauben 
 - 4 mal M3 Muttern
 
+## 3D Teile
+- 31_Sensorsation Dichtung TPU.stl
+- 32_Sensorsation Platinengrund.stl
+- 33_Sensorsation TOP.stl
+- 34_Sensorstation BME AS.stl
+- 35_Sensorstation Dach BME AS.stl
+- 36_Sensorstation Mittelteil x6.stl      6 Stück
+- 37_Sensorstation Raster.stl
+- 38_Senssorstation Bottom.stl
+39_Sensorstation Platinendeckel.stl
+
 ## Sonstiges
 - 2 *Kabeldurchführung 15mm
 
