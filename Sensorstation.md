@@ -29,7 +29,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - 33_Sensorsation TOP.stl
 - 34_Sensorstation BME AS.stl
 - 35_Sensorstation Dach BME AS.stl
-- 36_Sensorstation Mittelteil x6.stl      6 Stück
+- 36_Sensorstation Mittelteil x6.stl      ##6 Stück
 - 37_Sensorstation Raster.stl
 - 38_Senssorstation Bottom.stl
 39_Sensorstation Platinendeckel.stl
