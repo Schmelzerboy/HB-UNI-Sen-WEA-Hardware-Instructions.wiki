@@ -19,7 +19,7 @@ bei zwei Kugellager
 - Welle 5*40mm
 - zwei Kugellager 625ZZ
 
-## 3D Teile Achtung pro Station wird nur einmal ein Stator / Rotor benötigt!
+## 3D Teile Achtung pro Station wird nur einmal je ein Stator + Rotor benötigt!
 - 12_Anemometer Cup x3.stl (X)
 - 13_Anemometer Deckel.stl
 - 14_Anemometer Deckelrotor.stl (X)
