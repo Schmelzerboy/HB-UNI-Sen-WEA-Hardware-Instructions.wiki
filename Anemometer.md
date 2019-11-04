@@ -32,7 +32,7 @@ bei zwei Kugellager
 - 18_Anemometer Stator D16 ein Kugellager.stl (X)
 - 19_Anemometer Stator D16 zwei Kugellager.stl (X)
 
-(X) = sollte Support gedruckt werden
+(X) = sollte mit Support gedruckt werden
 
 D12 = 12 mm Rohr
 D16 = 16 mm Rohr
