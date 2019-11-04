@@ -3,7 +3,9 @@
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation.jpg)
 
 ## Platinendose
+
 [alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose.jpg)
+
 M3 Schrauben am besten einkleben damit sie nicht heraus fallen:
 
 
