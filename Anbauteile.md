@@ -16,9 +16,10 @@
 ## Materialliste für das Anbauteile:
 
 - 12 Muttern M6
-- 2 mal Zylinder/Sechskantschraube M6*30 mm
-- 2 mal Zylinder/Sechskantschraube M6*35 mm
-- 8 mal Zylinder/Sechskantschraube M6*25 mm
+- 2 mal Zylinderschraube M6*30 mm
+- 2 mal Zylinderschraube M6*35 mm
+- 8 mal Zylinderschraube M6*25 mm
+- 4 mal Zylinder- oder Sechskantschraube M6*30 mm (für Anbindung an Sensorstation / Regenmengenmodul)
 - 16 Muttern M3
 - 16 mal Zylinderschraube M3*25 mm
 - 1 mal 12/16 Rohr, 700 mm lang
