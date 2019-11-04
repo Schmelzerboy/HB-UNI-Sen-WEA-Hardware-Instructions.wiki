@@ -1,6 +1,6 @@
 ## Regenmengenmesser
 
-![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmengenmesser.jpg)
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmengenmesser01.jpg)
 
 
 
