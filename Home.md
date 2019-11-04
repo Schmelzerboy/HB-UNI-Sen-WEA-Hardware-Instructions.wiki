@@ -27,7 +27,7 @@ Falls es fragen zur Station (Mechanik/SW/Montage) gibt, bitte hier stellen:
 
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
-# Materialiste Elektronik
+## Materialiste Elektronik
 - 1 mal Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
 - 1 mal CC1101 (868MHz) Funkmodul https://de.aliexpress.com/item/32635393463.html
 - 1 mal VEML6070 UV-Sensor https://de.aliexpress.com/item/32855660001.html
@@ -47,7 +47,7 @@ https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790
 - 10 mal NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
-# Stecker
+## Stecker
 - Stecker "Molex"https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
 
 Alternativ bei Ali gefunden (noch nicht getestet):
@@ -56,7 +56,7 @@ Alternativ bei Ali gefunden (noch nicht getestet):
 Alternativ Dupont Stecker:
 - https://www.reichelt.de/my/1627121
 
-# Lager / Wellen / Stellringe
+## Lager / Wellen / Stellringe
 - 2 mal Gleitlager 5*8*5 
 https://www.ebay.at/itm/Sinterbronze-Buchse-5-x-8-x-5mm-Gleitlager-fur-5mm-Welle-5-8x5-Zylinderlager/142319813112?hash=item2122ec01f8:g:CYkAAOSwOgdYpfWW
 - 2 mal Stellringe 5 mm 
@@ -64,29 +64,29 @@ https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-D
 - 4 (3) mal  Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm https://www.ebay.de/itm/10-Stk-IBU-Rillenkugellager-Miniatur-Kugellager-625-ZZ-2Z-5x16x5-mm/283350443856?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 3 mal  5*60 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
 
-# Sontiges
+## Sontiges
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" 
 https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
 
-# Muttern alles in VA:
+## Muttern alles in VA:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 28 mal M3 Muttern VA DIN 934 / ISO 4032
 - 8 mal M8 Muttern VA DIN 934 / ISO 4032
 
-# Schrauben alles in VA
+## Schrauben alles in VA
 - 24 mal Zylinderschraube M3*25 mm VA
 - 4 mal Zylinderschraube M3*40 mm VA
 - 8 mal Zylinderschraube M6*25 mm VA
 - 6 mal Zylinderschraube M6*30 mm VA
 - 6 mal Zylinderschraube M6*35 mm VA
 
-# Gewindestangen alles in VA
+## Gewindestangen alles in VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 80 mm)
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x115 mm)
 
-# Spanplattenschrauben alles in VA
+## Spanplattenschrauben alles in VA
 - 4 mal 2,5*20 
 - 8 mal 3*12 mm
 
@@ -94,12 +94,12 @@ Optional Unterlegscheiben alles in VA
 - 28 mal M3 Unterlegscheiben VA
 - 30 mal M6 Unterlegscheiben VA
 
-# Rohre ALU oder VA 12 mm Alternativ 16 mm DM
+## Rohre ALU oder VA 12 mm Alternativ 16 mm DM
 - 1 mal 12/16*700 Rohr
 - 2 mal 12/16*150 Rohr
 - 2 mal 12/16*200 Rohr
 
-# Hilfmittel
+## Hilfmittel
 - 1,5 KG Filament ABS / ASA / PETG Weiss
 - Schleifpapier 180er / 400er / 600er 
 - Heißkleber
