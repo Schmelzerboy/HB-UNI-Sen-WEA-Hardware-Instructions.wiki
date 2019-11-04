@@ -13,7 +13,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - MAX44009 Helligkeitssensor
 - AS3935 Blitzdetektor
 
-Schraubenliste für die Sensorstation:
+## Schraubenliste für die Sensorstation:
 - 4 mal M8 *115 mm Gewindestangen
 - 8 mal M8 Muttern
 - 1 mal M6 *80 mm Gewindestange
@@ -21,7 +21,7 @@ Schraubenliste für die Sensorstation:
 - 4 mal M3 *40 mm Zylinderschrauben 
 - 4 mal M3 Muttern
 
-Sonstiges
+## Sonstiges
 - 2 *Kabeldurchführung 15mm
 
 ## Wichtiger Hinweis
