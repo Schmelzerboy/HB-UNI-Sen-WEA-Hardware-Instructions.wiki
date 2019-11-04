@@ -8,9 +8,10 @@
 - 26_Regenmodul D16 Stall.biz Zwischenstück.stl = gedacht für ein 16 mm Rohr
 
 
-Materialliste für das Regenmengenmesser:
+## Materialliste für das Regenmengenmesser:
 - 4 Muttern M6
-- 4 mal Zylinder/Sechskantschraube M6*30 
+- 4 mal Zylinderschraube M6*30 mm
 - 2 mal Spanplattenschraube 2,5x20 mm
+- 4 mal Zylinder/Sechskantschraube M6*30 mm für Anbindung an Sensorstation / Regenmengenmodul
 
 
