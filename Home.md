@@ -70,12 +70,12 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
 
-## Muttern alles in VA:
+## Muttern VA:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 28 mal M3 Muttern VA DIN 934 / ISO 4032
 - 8 mal M8 Muttern VA DIN 934 / ISO 4032
 
-## Schrauben alles in VA
+## Schrauben VA
 - 24 mal Zylinderschraube M3*25 mm VA
 - 4 mal Zylinderschraube M3*40 mm VA
 - 8 mal Zylinderschraube M6*25 mm VA
@@ -83,15 +83,15 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 6 mal Zylinderschraube M6*35 mm VA
 - 8 mal Sechskant- oder Zylinderschraube M6*30 mm VA (Anbindung für Regenmengenmodul / Sensorstation)
 
-## Gewindestangen alles in VA
+## Gewindestangen VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 80 mm)
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x115 mm)
 
-## Spanplattenschrauben alles in VA
+## Spanplattenschrauben VA
 - 4 mal 2,5*20 
 - 8 mal 3*12 mm
 
-Optional Unterlegscheiben alles in VA
+Optional Unterlegscheiben VA
 - 28 mal M3 Unterlegscheiben VA
 - 30 mal M6 Unterlegscheiben VA
 
