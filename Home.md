@@ -81,6 +81,7 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 8 mal Zylinderschraube M6*25 mm VA
 - 6 mal Zylinderschraube M6*30 mm VA
 - 6 mal Zylinderschraube M6*35 mm VA
+- 8 mal Sechskant- oder Zylinderschraube M6*30 mm VA (Anbindung für Regenmengenmodul / Sensorstation)
 
 ## Gewindestangen alles in VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 80 mm)
