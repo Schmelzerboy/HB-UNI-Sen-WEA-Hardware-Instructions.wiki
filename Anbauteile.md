@@ -33,6 +33,11 @@
 
 D12 = 12 mm Rohr D16 = 16 mm Rohr
 
+## Nachbohren Strebe
+Nachdem die meisten 3D Drucker gerade Bohrungen immer zu klein drucken sollte der Durchmesser 12/16 mm mit einem Forstnerbohrer auf Nennmaß aufgebohrt werden.
+
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Forstnerbohrer.JPG)
+
 
 
 
