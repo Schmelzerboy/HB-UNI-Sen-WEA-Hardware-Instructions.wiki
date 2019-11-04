@@ -21,7 +21,6 @@
 - 8 mal Zylinder/Sechskantschraube M6*25 mm
 - 16 Muttern M3
 - 16 mal Zylinderschraube M3*25 mm
-
 - 1 mal 12/16 Rohr, 700 mm lang
 - 2 mal 12/16 Rohr, 150 mm lang
 - 2 mal 12/16 Rohr, 200 mm lang
