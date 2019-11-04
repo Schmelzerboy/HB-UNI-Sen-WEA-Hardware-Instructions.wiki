@@ -5,9 +5,6 @@
 ## Hinweis:
 Das Anemometer gibt es in zwei Versionen. Mit einem Lager oder alternativ mit zwei Lager. Ich persönlich habe festgestellt das das Anemometer mit 2 Lager sehr stramm läuft aber viele Bastler finden die 2 Lager besser.
 
-Anemometer Stator D12 = gedacht für ein 12 mm Rohr
-
-Anemometer Stator D16 = gedacht für ein 16 mm Rohr
 
 ## Materialliste für das Anemometer:
 - 4 Muttern M3
@@ -22,7 +19,7 @@ bei zwei Kugellager
 - Welle 5*40mm
 - zwei Kugellager 625ZZ
 
-## 3D Teile 
+## 3D Teile Achtung pro Station wird nur einmal ein Stator / Rotor benötigt!
 - 12_Anemometer Cup x3.stl (X)
 - 13_Anemometer Deckel.stl
 - 14_Anemometer Deckelrotor.stl (X)
