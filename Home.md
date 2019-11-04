@@ -90,12 +90,14 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 4 mal 2,5*20 
 - 8 mal 3*12 mm
 
-# Optional Unterlegscheiben alles in VA
+Optional Unterlegscheiben alles in VA
 - 28 mal M3 Unterlegscheiben VA
 - 30 mal M6 Unterlegscheiben VA
 
-# Rohre ALU oder VA 12 mm Alternativ 16 mm Durchmesser
-- 1,5m 12mm oder 16mm Rohr VA oder ALU, ALU Rohr bekommt man im Baumarkt. VA Rohr eher beim Stahlhändler 
+# Rohre ALU oder VA 12 mm Alternativ 16 mm DM
+- 1 mal 12/16*700 Rohr
+- 2 mal 12/16*150 Rohr
+- 2 mal 12/16*200 Rohr
 
 # Hilfmittel
 - Schleifpapier
