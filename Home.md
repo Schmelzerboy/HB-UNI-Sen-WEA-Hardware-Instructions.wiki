@@ -56,7 +56,7 @@ Alternativ bei Ali gefunden (noch nicht getestet):
 Alternativ Dupont Stecker:
 - https://www.reichelt.de/my/1627121
 
-#Lager
+# Lager / Wellen / Stellringe
 - 2 mal Gleitlager 5*8*5 
 https://www.ebay.at/itm/Sinterbronze-Buchse-5-x-8-x-5mm-Gleitlager-fur-5mm-Welle-5-8x5-Zylinderlager/142319813112?hash=item2122ec01f8:g:CYkAAOSwOgdYpfWW
 - 2 mal Stellringe 5 mm 
