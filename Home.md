@@ -27,7 +27,7 @@ Falls es fragen zur Station (Mechanik/SW/Montage)  gibt bitte hier stellen:
 
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
-Materialiste:
+# Materialiste Elektronik
 - 1 mal Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
 - 1 mal CC1101 (868MHz) Funkmodul https://de.aliexpress.com/item/32635393463.html
 - 1 mal VEML6070 UV-Sensor https://de.aliexpress.com/item/32855660001.html
@@ -47,7 +47,7 @@ Materialiste:
 - 10 mal NEODYM SCHEIBEN MAGNETE D3x2 mm NdFeB N52 MAGNETE FLACH 350 G POWER https://www.ebay.de/itm/180935986047
 - 10 mal Kabeldurchführung 15mm Bohrloch https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
-
+# Stecker
 - Stecker "Molex"https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
 
 Alternativ bei Ali gefunden (noch nicht getestet):
