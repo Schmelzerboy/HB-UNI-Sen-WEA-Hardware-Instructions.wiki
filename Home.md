@@ -28,7 +28,7 @@ Falls es fragen zur Station (Mechanik/SW/Montage)  gibt bitte hier stellen:
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
 Materialiste:
-- 1 mal Arduino Pro Mini 3.3V/8MHz 
+# - 1 mal Arduino Pro Mini 3.3V/8MHz 
 https://de.aliexpress.com/item/32342672626.html
 - 1 mal CC1101 (868MHz) Funkmodul 
 https://de.aliexpress.com/item/32635393463.html
@@ -45,7 +45,7 @@ https://www.stall.biz/produkt/regenmelder-sensorplatine
 - 1 mal NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. MPSA13 
 https://de.aliexpress.com/item/32403207543.html
 - 1 mal Keramikkondensator 1nF
- https://de.aliexpress.com/item/665935355.html
+https://de.aliexpress.com/item/665935355.html
 - 10 mal Reed-Kontakte 
 https://de.aliexpress.com/item/32803902404.html
 - 2 mal Keramikkondensator 100nF 
@@ -64,7 +64,7 @@ https://www.ebay.de/itm/180935986047
 - 10 mal Kabeldurchführung 15mm Bohrloch 
 https://www.ebay.de/itm/10-St-Kabeldurchf%C3%BChrung-f%C3%BCr-15mm-Bohrloch-Gummistopfen-T%C3%BClle/110455318645?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - Stecker "Molex"
-- https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
+https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
 
 Alternativ bei Ali gefunden (noch nicht getestet):
 - https://de.aliexpress.com/item/33032589428.html?mb=Y2QGeKl0yK3JB7e&srcSns=Copy%20to%20Clipboard&tid=white_backgroup_101&tt=sns_Copy&fbclid=IwAR1G5CyZgQvJbKtaSfkIe18sN0LtM_rao0Ge65DguKuInVnUIWajtK8WqwA&aff_platform=default&cpt=1571255775828&templateId=white_backgroup_101&platform=AE&sk=BtzemWmU&aff_trace_key=2bca817de78e44f19c3c06bd4ee4c6f3-1571255775828-07375-BtzemWmU&businessType=ProductDetail&terminal_id=0aa15a06a0f247559d17827ff183d7a0
