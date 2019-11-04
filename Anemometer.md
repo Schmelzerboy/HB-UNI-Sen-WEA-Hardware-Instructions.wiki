@@ -23,16 +23,15 @@ bei zwei Kugellager
 - zwei Kugellager 625ZZ
 
 ## 3D Teile 
-- 12_Anemometer Cup x3.stl
+- 12_Anemometer Cup x3.stl (*)
 - 13_Anemometer Deckel.stl
-- 14_Anemometer Deckelrotor.stl
-- 15_Anemometer Rotor.stl
-- 16_Anemometer Stator D12 ein Kugellager.stl
-oder
-- 17_Anemometer Stator D12 zwei Kugellager.stl
-- 18_Anemometer Stator D16 ein Kugellager.stl
-oder
-19_Anemometer Stator D16 zwei Kugellager.stl
+- 14_Anemometer Deckelrotor.stl *
+- 15_Anemometer Rotor.stl *
+- 16_Anemometer Stator D12 ein Kugellager.stl *
+- 17_Anemometer Stator D12 zwei Kugellager.stl *
+- 18_Anemometer Stator D16 ein Kugellager.stl *
+- 19_Anemometer Stator D16 zwei Kugellager.stl *
+* 
 
 ## Lager auf Welle ziehen
 Die 5 mm VA Stifte haben normaler weise einen Durchmesser von >5,00 mm. Das kann für das Lager schon zu groß sein. Deshalb sollte die Welle mit Schleifpapier (Körnung ca. 240) abgezogen werden. Am besten geht das im Akkuschrauber oder Ständerbohrmaschine. Das Kugellager muss auf der Welle fest sitzen.
