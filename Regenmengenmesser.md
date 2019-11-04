@@ -18,6 +18,9 @@ Materialliste für das Regenmengenmesser:
 
 (X) = sollte mit Support gedruckt werden
 
+## Neodyn Magnete in Wippe einpressen und festkleben
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/regenmesser%20wippe.JPG)
+
 ## Klebehinweis Regenmessmodul
 Welle und Lager sollte gegen verdrehen / verschieben gesichert werden. Die Wippe muss leichtgängig sein!
 
