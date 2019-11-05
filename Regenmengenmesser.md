@@ -24,7 +24,7 @@
 ## Neodyn Magnete in Wippe einpressen und festkleben
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/regenmesser%20wippe.JPG)
 
-## Klebehinweis Regenmessmodul
+## Klebehinweis Regenmengenmessmodul
 Welle und Lager sollte gegen verdrehen / verschieben gesichert werden. Die Wippe muss leichtgängig sein!
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmengenmesser02.jpg)
