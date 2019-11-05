@@ -21,4 +21,6 @@
 
 D12 = 12mm Rohr / D16 = 16mm Rohr
 
+4 mal M6 Muttern in das Zwischenstück einlegen, die Muttern sind mit Heisskleber gegen herausfallen zu sichern. 
 
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/regenmodul%20stall.jpg)
