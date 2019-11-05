@@ -61,7 +61,7 @@ Die Wandlinen am Stator markieren die Einpresstiefe des Rotors auf dem Stator. I
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer%20sitzt.jpg)
 
 ## Verdrahtung
-Reedkontakt so biegen er in di Ausspartung passt dann anlöten. Reedkontakt fest kleben, so das er komplett in der Aussparung verschwindet.
+Reedkontakt so biegen er in die Aussparung des Stators passt dann anlöten. Reedkontakt fest kleben, so das er komplett in der Aussparung verschwindet.
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer_reed.jpg)
 
