@@ -62,5 +62,7 @@ Reedkontakt so biegen er in di Ausspartung passt dann anlöten. Reedkontakt fest
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer_reed.jpg)
 
-R13 und C5 an den Reedkontakt anlöten und in den Hohraum verstecken Schaltplan siehe hier: https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Elektronik_Verdrahtung
+R13 und C5 an den Reedkontakt anlöten und in den Hohraum verstecken 
+
+Schaltplan siehe hier: https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Elektronik_Verdrahtung
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer%20elek.jpg)
