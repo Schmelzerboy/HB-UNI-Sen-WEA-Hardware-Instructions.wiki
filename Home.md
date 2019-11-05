@@ -107,6 +107,7 @@ Optional Unterlegscheiben VA
 - Heißkleber
 - Silikon
 - ABS / PETG Kleber (Uhu Plus oder ähnliches)
+- Schraubensicherung z. B. Loctite 243 
 
 
 
