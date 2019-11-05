@@ -92,9 +92,9 @@ Optional Unterlegscheiben VA
 - 30 mal M6 Unterlegscheiben VA
 
 ## Rohre ALU oder VA 12 mm Alternativ 16 mm DM
-- 1 mal 12/16*700 Rohr
-- 2 mal 12/16*150 Rohr
-- 2 mal 12/16*200 Rohr
+- 1 mal 12/16*700 mm Rohr
+- 2 mal 12/16*150 mm Rohr
+- 2 mal 12/16*200 mm Rohr
 
 ## Hilfsmittel
 - 1,5 KG Filament ABS / ASA / PETG Weiss
