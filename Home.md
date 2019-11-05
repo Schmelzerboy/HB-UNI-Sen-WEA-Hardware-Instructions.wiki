@@ -80,7 +80,7 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 8 mal Sechskant- oder Zylinderschraube M6*30 mm VA (Anbindung für Regenmengenmodul / Sensorstation)
 
 ## Gewindestangen VA
-- 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 80 mm)
+- 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 1x80 mm)
 - 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x115 mm)
 
 ## Spanplattenschrauben VA
