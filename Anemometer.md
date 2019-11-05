@@ -10,8 +10,11 @@ Das Anemometer gibt es in zwei Versionen. Mit einem Lager oder alternativ mit zw
 - 4 Muttern M3
 - 4 Zylinderschrauben M3*25 mm
 - 2 Spanplattenschraube 3*12 VA
-- 2 Reedkontakte
+- 1 Reedkontakte
 - 1 Neondyn Magnet 
+- 1 Widerstand R13 100Ohm
+- 1 Kondensator C5 100 nF
+- Litzenkabel
 
 bei einem Kugellager
 - Welle 5*27mm
