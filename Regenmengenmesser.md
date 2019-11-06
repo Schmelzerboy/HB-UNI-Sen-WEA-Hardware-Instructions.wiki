@@ -25,7 +25,7 @@
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/regenmesser%20wippe.JPG)
 
 ## Klebehinweis Regenmengenmessmodul
-Welle und Lager sollte gegen verdrehen / verschieben gesichert werden. Die Wippe muss leichtgängig sein!
+Welle und Lager sollte gegen verdrehen / verschieben gesichert werden, sind die 5 mm Bohrung in der Wippe zu klein sollte die Bohrung mit einem Akku schrauber aufgebohrt werden. Das Gleiche gilt auch für die 8 mm Bohrung in der Regenmesserbase.  Die Wippe muss leichtgängig sein!
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmengenmesser02.jpg)
 
