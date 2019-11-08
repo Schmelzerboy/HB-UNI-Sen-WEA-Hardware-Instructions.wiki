@@ -42,6 +42,7 @@ https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790
 - etliche Widerstände (Werte bitte dem Schaltplan entnehmen) 100; 10k;100k;2,2k;3,9k; 5,6k; 24k; 8,2k; 64,9k;120k; 16k Unter dem Suchbegiff "Widerstandssortiment" findet Ihr bei Ebay / Ali beste Treffer.
 - 1 mal Mikro-Taster 6/6/5 mm (zum Aktivieren der Anlernfunktion) https://www.ebay.de/itm/20Stk-Neu-6-6-5mm-6-x-6-x-5mm-Momentary-Schalter-Tactile-Micro-Drucktaster/121506022594?hash=item1c4a52c4c2:g:bg0AAMXQEgpTFfd~
 - 1 mal Platine https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Platine
+- 1 mal Stiftleiste 2,00 gerade https://www.reichelt.de/stiftleisten-2-00-mm-1x32-gerade-mpe-150-1-032-p119969.html?&trstct=pol_0
 
 ## Stecker
 - Stecker "Molex"https://www.reichelt.de/my/1627102 (leider habe ich keine 7 Polige Molex Stecker gefunden)
