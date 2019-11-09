@@ -60,7 +60,7 @@ https://www.ebay.at/itm/Sinterbronze-Buchse-5-x-8-x-5mm-Gleitlager-fur-5mm-Welle
 https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-DIN914-von-4-bis-40-mm-VA/282866674280?hash=item41dc2aea68:m:m1aKgvY2-F00nnQiwdSNnrg
 - 4 (3) mal  Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm https://www.ebay.de/itm/10-Stk-IBU-Rillenkugellager-Miniatur-Kugellager-625-ZZ-2Z-5x16x5-mm/283350443856?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 3 mal  5*60 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
-- 3 mal Neodyn Magnete 3*2 mm https://www.ebay.de/itm/10-NEODYM-SCHEIBEN-MAGNETE-D3x2-mm-NdFeB-N52-MAGNETE-FLACH-350-G-POWER/180935986047?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
+- 3 mal Neodyn Magnete D3*2 mm https://www.ebay.de/itm/10-NEODYM-SCHEIBEN-MAGNETE-D3x2-mm-NdFeB-N52-MAGNETE-FLACH-350-G-POWER/180935986047?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 
 ## Sonstiges:
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" 
