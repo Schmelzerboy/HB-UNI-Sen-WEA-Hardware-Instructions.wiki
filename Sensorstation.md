@@ -16,7 +16,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - AS3935 Blitzdetektor
 
 ## Schraubenliste für die Sensorstation:
-- 4 mal M8 *115 mm Gewindestangen
+- 4 mal M8 *120 mm Gewindestangen
 - 8 mal M8 Muttern
 - 1 mal M6 *80 mm Gewindestange
 - 10 mal M6 Muttern
