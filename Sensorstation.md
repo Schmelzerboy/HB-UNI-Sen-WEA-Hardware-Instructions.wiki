@@ -32,7 +32,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - 36_Sensorstation Mittelteil x6.stl      
 - 37_Sensorstation Raster.stl
 - 38_Senssorstation Bottom.stl
-39_Sensorstation Platinendeckel.stl
+- 39_Sensorstation Platinendeckel.stl
 
 ## Sonstiges
 - 2 *Kabeldurchführung 15mm
