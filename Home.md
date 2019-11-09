@@ -83,7 +83,7 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 
 ## Gewindestangen VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 1x80 mm)
-- 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x115 mm)
+- 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x120 mm)
 
 ## Spanplattenschrauben VA
 - 4 mal 2,5*20 mm
