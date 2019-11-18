@@ -6,7 +6,7 @@
 
 * [Anemometer](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer)
 
-- Windrichtung
+# Windrichtung
 
  * [Windrichtung Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung)
 
