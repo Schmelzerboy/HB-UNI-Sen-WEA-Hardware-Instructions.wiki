@@ -37,5 +37,5 @@ Wenn alle Reedkontakte schalten die Position des Rotors markieren
 Wenn alle Reedkontakte schalten dann den Ring am Stator mit Heisskleber fixieren
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/heisskleber.JPG)
 
-Widerstände in der unterseite des Stators zusammen löten und mit einem Litzenkabel verbinden
+Widerstände in der Unterseite des Stators zusammen löten und mit einem Litzenkabel verbinden
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Widers%C3%A4nde%20zusammenl%C3%B6ten.JPG)
