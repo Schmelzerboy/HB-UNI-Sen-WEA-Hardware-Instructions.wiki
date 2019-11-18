@@ -30,3 +30,6 @@ Litzendraht am Ring anlöten und Reedkontakten in Stator einfügen
 
 Neodynmagnet in Roto einpessen und Rotor auf Stator pressen, dann mit Ohmmeter die einzelnen Widerstände durchmessen. Alle Widerstände müssen schalten! Es darf nur immer ein Widerstand geschaltet sein!
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/neodynmagnet.JPG)
+
+Wenn alle Reedkontakte schalten die Position des Rotors markieren
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/rotor%20markieren.JPG)
