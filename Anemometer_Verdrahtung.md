@@ -1,4 +1,4 @@
-## Verdrahtung
+
 
 ## Materialliste:
 - 1 Widerstand R13 100Ohm
