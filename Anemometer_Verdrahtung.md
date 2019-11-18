@@ -1,5 +1,6 @@
 ## Verdrahtung
 Reedkontakt so biegen er in die Aussparung des Stators passt dann anlöten. Reedkontakt fest kleben, so das er komplett in der Aussparung verschwindet.
+## Wichtig: Reedkontakt ist vor Einbau auf Funktion (Ohmmeter) zu prüfen
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Anemometer_reed.jpg)
 
