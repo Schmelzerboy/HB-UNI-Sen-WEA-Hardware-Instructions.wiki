@@ -70,3 +70,6 @@ M6 Muttern nicht zu fest anziehen.
 Teile Sensorstation Mittelteil (6 Stück) werden aufeinander gestapelt in das Sensorstation Top gelegt, danach wird das Teil Sensorstation Raster eingelegt. M8 Schrauben sind mit schraubenkleber zu sichern, Schrauben nicht auf "block" schrauben da die M8 Muttern sonst die Plastikteile zerstören. 
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/zusammwnbau%20sensorstation.jpg)
+
+Distanzstück "44_Optional_Distanzstück.stl" auf die M8 Gewindestangen schrauben. Werden die Distanzstücke verwendet muss Gesindestange 120 mm (sonst 150 mm) lang sein .
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/optional.JPG)
