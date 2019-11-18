@@ -1,4 +1,4 @@
-## Windrichtung Verdrahtung
+
 
 Benötigte Teile:
 - div. Widerstände (siehe Schaltplan)
