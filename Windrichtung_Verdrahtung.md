@@ -15,5 +15,5 @@ Ring auf Stator legen und an den Löchern markieren
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Ringmarkieren.JPG)
 
 Reedkontakte aut einer Seite abschneiden (ca. 5 mm stehen lassen) und auf den Markierungen am Ring löten
-# Wichtig der Reedkontakt sollte vorher auf Funktion (Ohmmeter) getestet werden!
+## Wichtig der Reedkontakt sollte vorher auf Funktion (Ohmmeter) getestet werden!
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontaktl%C3%B6ten.JPG)
