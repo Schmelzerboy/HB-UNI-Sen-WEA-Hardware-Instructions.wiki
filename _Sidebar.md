@@ -12,7 +12,9 @@ Windrichtung
 
  * [Windrichtung Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung_Verdrahtung)
 ***
-* [Regenmengenmesser](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser)
+Regenmengenmesser
+* [Regenmengenmesser Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser)
+* [Regenmengenmesser Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser_Verdrahtung)
 ***
 * [Regenmodul (Stall.biz)](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
 ***
