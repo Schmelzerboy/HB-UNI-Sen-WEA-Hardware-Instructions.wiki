@@ -3,4 +3,5 @@
 - 1 Reedkontakt
 - Litzenkabel
 
-(https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontakte%20biegen.JPG)
+Reedkontakt an beiden Seiten um 90 Grad biegen
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontakte%20biegen.JPG)
