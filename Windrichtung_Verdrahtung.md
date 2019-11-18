@@ -4,6 +4,7 @@ Benötigte Teile:
 - div. Widerstände (siehe Schaltplan)
 - Silberdraht
 - 8 Reedkontakte
+- 1 Neodynmagnet
 - div. Litzendraht
 
 Mit Silberdraht einen Ring (DM 24 mm) biegen,  als Biegevorlage kann eine M8 Scheibe DIN 9021 verwenden.
@@ -26,3 +27,6 @@ Schaltplan siehe hier: https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Elektroni
 
 Litzendraht am Ring anlöten und Reedkontakten in Stator einfügen
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontakte_einf%C3%BChren.JPG)
+
+Neodynmagnet in Roto einpessen und Rotor auf Stator pressen, dann mit Ohmmeter die einzelnen Widerstände durchmessen. Alle Widerstände müssen schalten! Es darf nur immer ein Widerstand geschaltet sein!
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/neodynmagnet.JPG)
