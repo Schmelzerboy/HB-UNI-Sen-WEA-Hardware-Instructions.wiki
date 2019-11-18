@@ -59,6 +59,7 @@ https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-D
 - 4 (3) mal  Miniatur Kugellager 625 ZZ = 2Z 5x16x5 mm https://www.ebay.de/itm/10-Stk-IBU-Rillenkugellager-Miniatur-Kugellager-625-ZZ-2Z-5x16x5-mm/283350443856?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
 - 3 mal  5*60 mm Zylinderstife VA https://www.ebay.de/itm/Zylinderstifte-2-10-mm-DIN-7-Edelstahl-V1A-Zylinderstift-Passtifte-Toleranz-m6/113005124646?hash=item1a4fa15c26:m:mA-0_rkIcGwsp1jGHB3ZPAg
 - 3 mal Neodyn Magnete D3*2 mm https://www.ebay.de/itm/10-NEODYM-SCHEIBEN-MAGNETE-D3x2-mm-NdFeB-N52-MAGNETE-FLACH-350-G-POWER/180935986047?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649
+- Siberdraht https://www.amazon.de/efco-22-220-08-Silberdraht/dp/B0043DXIA4/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=silberdraht&qid=1574100554&sr=8-7
 
 ## Sonstiges:
 - 1 mal Glasdeckel Einmachglas IKEA "Korken" 
