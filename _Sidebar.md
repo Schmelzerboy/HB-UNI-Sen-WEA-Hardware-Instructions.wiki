@@ -6,11 +6,11 @@
 
 * [Anemometer](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer)
 
-* Windrichtung
+Windrichtung
 
-* * [Windrichtung Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung)
+ * [Windrichtung Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung)
 
-* * [Windrichtung Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung_Verdrahtung)
+ * [Windrichtung Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Windrichtung_Verdrahtung)
 
 * [Regenmengenmesser](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser)
 
