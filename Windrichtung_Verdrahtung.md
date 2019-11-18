@@ -1,10 +1,10 @@
 ## Windrichtung Verdrahtung
 
-Benötigte Teile
-- div. Widerstände (siehe Schaltplan
+Benötigte Teile:
+- div. Widerstände (siehe Schaltplan)
 - Silberdraht
-- Reedkontakte
+- 8 Reedkontakte
 
-Mit Siblberdraht Ring biegen,  M8 DIN 9021
+Mit Silberdraht einen Ring (DM 24 mm) biegen,  als Biegevorlage kann eine M8 Scheibe DIN 9021 verwenden.
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Ring.JPG)
