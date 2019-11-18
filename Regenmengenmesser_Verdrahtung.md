@@ -9,3 +9,6 @@ Reedkontakt an beiden Seiten um 90 Grad biegen
 
 Mit Lötkolben das Ende des Reedkonkt heiss machen und den Draht in die Aussparung einschmelzen
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontakte%20schmelzen.JPG)
+
+Reedkontakt mit Heisskleber sicheren, Litzenkabel anlöten und verschrumpfen
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmengenmesser%20zusammenbau.JPG)
