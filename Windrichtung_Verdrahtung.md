@@ -18,5 +18,6 @@ Reedkontakte aut einer Seite abschneiden (ca. 5 mm stehen lassen) und auf den Ma
 ## Wichtig der Reedkontakt sollte vorher auf Funktion (Ohmmeter) getestet werden!
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontaktl%C3%B6ten.JPG)
 
-Widerstände an den Reedkontaken anlöten
+Widerstände an den Reedkontakten anlöten
+Schaltplan siehe hier: https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Elektronik_Verdrahtung
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/widerstandl%C3%B6ten.JPG)
