@@ -4,6 +4,8 @@
 - 1 Widerstand R13 100Ohm
 - 1 Kondensator C5 100 nF
 - Litzenkabel
+
+
 Reedkontakt so biegen er in die Aussparung des Stators passt dann anlöten. Reedkontakt fest kleben, so das er komplett in der Aussparung verschwindet.
 ## Wichtig: Reedkontakt ist vor Einbau auf Funktion (Ohmmeter) zu prüfen
 
