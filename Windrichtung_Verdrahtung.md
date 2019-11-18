@@ -4,6 +4,7 @@ Benötigte Teile:
 - div. Widerstände (siehe Schaltplan)
 - Silberdraht
 - 8 Reedkontakte
+- div. Litzendraht
 
 Mit Silberdraht einen Ring (DM 24 mm) biegen,  als Biegevorlage kann eine M8 Scheibe DIN 9021 verwenden.
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Ring.JPG)
@@ -22,3 +23,6 @@ Widerstände an den Reedkontakten anlöten
 
 Schaltplan siehe hier: https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Elektronik_Verdrahtung
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/widerstandl%C3%B6ten.JPG)
+
+Litzendraht am Ring anlöten und Reedkontakten in Stator einfügen
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/reedkontakte_einf%C3%BChren.JPG)
