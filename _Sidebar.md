@@ -3,7 +3,7 @@
 * [Sensorstation](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Sensorstation)
 ***
 Anemometer
-* [Anemometer Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer)
+* [Anemometer Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer_Mechanik)
 
 * [Anemometer Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anemometer_Verdrahtung)
 ***
