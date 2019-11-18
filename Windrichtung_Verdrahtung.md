@@ -33,3 +33,6 @@ Neodynmagnet in Roto einpessen und Rotor auf Stator pressen, dann mit Ohmmeter d
 
 Wenn alle Reedkontakte schalten die Position des Rotors markieren
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/rotor%20markieren.JPG)
+
+Wenn alle Reedkontakte schalten dann den Ring am Stator mit Heisskleber fixieren
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/heisskleber.JPG)
