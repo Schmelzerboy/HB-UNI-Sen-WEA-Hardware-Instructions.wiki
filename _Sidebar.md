@@ -20,4 +20,4 @@ Regenmengenmesser
 ***
 Anbauteile
 * [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile)
- * [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile_Verdrahten)
+** [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile_Verdrahten)
