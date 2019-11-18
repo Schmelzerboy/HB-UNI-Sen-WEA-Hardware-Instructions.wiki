@@ -18,4 +18,6 @@ Regenmengenmesser
 ***
 * [Regenmodul (Stall.biz)](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
 ***
-* [Anbauteile](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile)
+Anbauteile
+* [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile)
+* * [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile_Verdrahten)
