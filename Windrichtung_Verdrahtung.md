@@ -1,7 +1,7 @@
 
 
 Benötigte Teile:
-- div. Widerstände (siehe Schaltplan)
+- Widerstände 2,2/5,6/24/8,26/64,9/120/16/3,9 KOhm
 - Silberdraht
 - 8 Reedkontakte
 - 1 Neodynmagnet
