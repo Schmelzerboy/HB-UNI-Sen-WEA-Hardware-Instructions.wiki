@@ -24,6 +24,6 @@ Anbauteile
 
 ***
 Platine
- * [Platine Molex](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine Molex)
+ * [Platine Molex](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine_Molex)
 
- * [Platine Dupont](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine Dupont)
+ * [Platine Dupont](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine_Dupont)
