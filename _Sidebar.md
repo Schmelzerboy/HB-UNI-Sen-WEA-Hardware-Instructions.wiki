@@ -1,6 +1,6 @@
 * [Home](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki)
 ***
-Sensorstation
+### Sensorstation
 * [Sensorstation Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Sensorstation)
 
 * [Sensorstation Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Sensorstation_Verdrahtung)
