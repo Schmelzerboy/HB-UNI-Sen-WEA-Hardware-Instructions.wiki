@@ -1,7 +1,7 @@
-# Vorderseite
+## Vorderseite
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dupont%20vorderseite.jpg)
 
-# Ruckseite
+## Rückseite
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dupont%20R%C3%BCckseite.jpg)
 
 ## Materialliste für die Platine:
