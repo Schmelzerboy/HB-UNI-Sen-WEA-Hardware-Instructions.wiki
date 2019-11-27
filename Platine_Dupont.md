@@ -15,4 +15,5 @@
 - 1 mal Kondensator C2 10 müF
 - 1 mal Kondensator C1 1 nF
 - Div. Dupont Stecker
+- 3D Druckteile 45_Dupontstecker 742
 - 8,3 cm Draht für Antenne
