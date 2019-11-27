@@ -15,3 +15,4 @@
 - 1 mal Kondensator C2 10 müF
 - 1 mal Kondensator C1 1 nF
 - Div. Dupont Stecker
+- 8,3 cm Draht
