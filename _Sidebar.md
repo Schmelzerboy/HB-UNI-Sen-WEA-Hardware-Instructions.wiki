@@ -21,3 +21,9 @@ Regenmengenmesser
 Anbauteile
 * [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile)
 * [Anbauteile Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile_Verdrahten)
+
+***
+Platine
+ * [Platine Molex](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine Molex)
+
+ * [Platine Dupont](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Platine Dupont)
