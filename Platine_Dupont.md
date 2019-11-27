@@ -17,3 +17,8 @@
 - Div. Dupont Stecker
 - 3D Druckteile 45_Dupontstecker 742
 - 8,3 cm Draht für Antenne
+
+45_Dupontstecker 742 ausdrucken
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dupount%20Stecker.jpg)
+
+
