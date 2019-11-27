@@ -13,4 +13,4 @@ VEML6070 und MAX4409 Sensor verlöten und auf "39_Sensorstation Platinendeckel" 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensordach.jpg)
 
 AS3935 und BME280 Sensor verlöten und auf "34_Sensorstation BME AS" mit Distanzstücken (46_Distanz M2_5) montieren M2.5*16mm
-![alt text]https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/AS%20BME.jpg
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/AS%20BME.jpg)
