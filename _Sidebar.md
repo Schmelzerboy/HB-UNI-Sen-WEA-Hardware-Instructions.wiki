@@ -1,3 +1,4 @@
+### Home
 * [Home](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki)
 ***
 ### Sensorstation
@@ -20,7 +21,9 @@
 * [Regenmengenmesser Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmengenmesser_Verdrahtung)
 ***
 ### Regenmodul
-* [Regenmodul (Stall.biz)](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
+* [Regenmodul (Stall.biz) Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz))
+
+* [Regenmodul (Stall.biz) Verdrahtung](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Regenmodul (Stall.biz)_Verdrahtung)
 ***
 ### Anbauteile
 * [Anbauteile Mechanik](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/wiki/Anbauteile)
