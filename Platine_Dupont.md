@@ -22,4 +22,11 @@
 45_Dupontstecker 742 ausdrucken und über Dupontstecker zeihen
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dupount%20Stecker.jpg)
 
+## IC2 Sensoren
+VEML6070 UV-Sensor; BME280 Temp-/Feuchte-/Luftdrucksensor und MAX44009 Helligkeitssensor werden an den Ic2 Bus (J2 J3 J4) angeschlossen, es ist auf möglichst kurze Kabel zu achten. 
+Pinout siehe hier:
+
+
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/IC2%20Pinout.jpg)
+
 
