@@ -10,3 +10,4 @@
 - 1 mal Mikro-Taster 6/6/5 mm
 - 1 mal Kondensator C2 10 müF
 - 1 mal Kondensator C1 1 nF
+- Molex Stecker 2/4/7 Fach
