@@ -24,7 +24,8 @@
 
 ## IC2 Sensoren
 VEML6070 UV-Sensor; BME280 Temp-/Feuchte-/Luftdrucksensor und MAX44009 Helligkeitssensor werden an den Ic2 Bus (J2 J3 J4) angeschlossen, es ist auf möglichst kurze Kabel zu achten. 
-Pinout siehe hier:
+
+Pinout für (J2-J4) ist identisch:
 
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/IC2%20Pinout.jpg)
