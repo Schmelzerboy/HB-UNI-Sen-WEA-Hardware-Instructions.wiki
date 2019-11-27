@@ -1,4 +1,4 @@
-![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/received_685807538616074.jpeg)
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Dupont%20vorderseite.jpg)
 
 ## Materialliste für die Platine:
 - Platine
