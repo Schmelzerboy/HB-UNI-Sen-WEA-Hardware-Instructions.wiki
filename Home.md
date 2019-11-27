@@ -27,6 +27,10 @@ Falls es fragen zur Station (Mechanik/SW/Montage) gibt, bitte hier stellen:
 
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
+Fall es es fragen zu den 3D Druck Teilen gibt:
+
+https://homematic-forum.de/forum/viewtopic.php?f=76&t=54357
+
 ## Materialiste Elektronik
 - 1 mal Arduino Pro Mini 3.3V/8MHz https://de.aliexpress.com/item/32342672626.html
 - 1 mal CC1101 (868MHz) Funkmodul https://de.aliexpress.com/item/32635393463.html
