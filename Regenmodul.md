@@ -1,4 +1,3 @@
-## Regenmodul (Stall.biz)
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Regenmodul%20Stall.biz%20gesamt.jpg)
 
