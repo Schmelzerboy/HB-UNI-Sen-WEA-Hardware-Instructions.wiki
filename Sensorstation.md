@@ -71,7 +71,7 @@ Teile Sensorstation Mittelteil (6 Stück) werden aufeinander gestapelt in das Se
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/zusammwnbau%20sensorstation.jpg)
 
-Distanzstück "44_Optional_Distanzstück.stl" auf die M8 Gewindestangen schrauben. Werden die Distanzstücke verwendet muss Gesindestange 120 mm (sonst 150 mm) lang sein .
+Distanzstück "44_Optional_Distanzstück.stl" auf die M8 Gewindestangen schrauben. Werden die Distanzstücke verwendet muss Gewindestange 150 mm (ohne 120 mm) lang sein .
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/optional.JPG)
 
 Das Distanzstück soll die Montage bzw. Demontage erleichtern
