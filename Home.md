@@ -75,6 +75,7 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
 - 28 mal M3 Muttern VA DIN 934 / ISO 4032
 - 8 mal M8 Muttern VA DIN 934 / ISO 4032
+- 6 mal 2.5 Muttern VA DIN 934 / ISO 4032
 
 ## Schrauben VA
 - 24 mal Zylinderschraube M3*25 mm VA
@@ -83,6 +84,8 @@ https://www.ikea.com/de/de/p/korken-dose-mit-deckel-klarglas-70213545/
 - 6 mal Zylinderschraube M6*30 mm VA
 - 6 mal Zylinderschraube M6*35 mm VA
 - 8 mal Sechskant- oder Zylinderschraube M6*30 mm VA (Anbindung für Regenmengenmodul / Sensorstation)
+- 3 mal Zylinderschraubem M2.5*16 mm
+- 3 mal Zylinderschrauben M2.5*10 mm
 
 ## Gewindestangen VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 1x80 mm)
