@@ -23,7 +23,7 @@ Oder hier auf Github:
 
 https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions
 
-Falls es fragen zur Station (Mechanik/SW/Montage) gibt, bitte hier stellen:
+Falls es fragen zur Station (Mechanik/SW) gibt, bitte hier stellen:
 
 https://homematic-forum.de/forum/viewtopic.php?p=538790#p538790 
 
