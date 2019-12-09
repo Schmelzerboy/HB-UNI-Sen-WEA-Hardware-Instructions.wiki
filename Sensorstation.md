@@ -2,12 +2,12 @@
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation_1.jpg)
 
-## Platinendose
+## Platinendose 
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose.jpg)
 M3 Schrauben am besten einkleben damit sie nicht heraus fallen:
 
-
+## Platinendose Dupont
 
 Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem Arduino und dem Funkmodul verbaut (Platinendose) so wie folgende Sensoren:
 - VEML6070 UV-Sensor
