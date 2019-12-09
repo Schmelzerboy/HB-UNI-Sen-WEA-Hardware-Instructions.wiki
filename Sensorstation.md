@@ -7,10 +7,9 @@
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose.jpg)
 M3 Schrauben am besten einkleben damit sie nicht heraus fallen:
 
-## Platinendose Dupont
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Platinendose%20Dupont.jpg)
-
+Werden die Dupont Stecker verwendet kann man den zusätzlichen Adapter 39_1_Sensorstation Dupont Adapter aufgesetzt werden
 
 
 Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem Arduino und dem Funkmodul verbaut (Platinendose) so wie folgende Sensoren:
