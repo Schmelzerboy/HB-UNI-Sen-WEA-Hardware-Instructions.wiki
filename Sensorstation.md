@@ -1,6 +1,6 @@
 
 
-![alt text](htthttps://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation_2.jpg)
+![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/Sensorstation_2.jpg)
 
 ## Platinendose 
 
