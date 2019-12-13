@@ -86,7 +86,7 @@ https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-D
 
 ## Gewindestangen VA
 - 1 mal 1m Gewindestange M6 VA DIN 975 976 (Netto 1x80 mm)
-- 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x120 mm)
+- 1 mal 1m Gewindestangen  M8 V2A  DIN 975 976 (Netto 4x120 mm / bzw. 4x115 mm)
 
 ## Spanplattenschrauben VA
 - 4 mal 2,5*20 mm
