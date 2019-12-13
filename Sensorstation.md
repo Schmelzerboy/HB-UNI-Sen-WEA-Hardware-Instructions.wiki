@@ -19,7 +19,7 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - AS3935 Blitzdetektor
 
 ## Schraubenliste für die Sensorstation:
-- 4 mal M8 *120 mm Gewindestangen
+- 4 mal M8 *120 mm (bzw. 4x115mm) Gewindestangen
 - 8 mal M8 Muttern
 - 1 mal M6 *80 mm Gewindestange
 - 10 mal M6 Muttern
@@ -37,8 +37,6 @@ Die Sensorstation ist das "Herz" der Wetterstation hier ist die Platine mir dem 
 - 38_Senssorstation Bottom.stl
 - 39_Sensorstation Platinendeckel.stl
 
-## Sonstiges
-- 2 *Kabeldurchführung 15mm
 
 ## Wichtiger Hinweis
 1. Diese Sensoren laufen auf dem IC2 Bus. Was der IC2 Bus überhaupt nicht verträgt sind lange Leitungen, deshalb müssen die Leitungen von der Platine so kurz wie möglich gehalten werden (max. 5-6 cm)
@@ -74,7 +72,7 @@ Teile Sensorstation Mittelteil (6 Stück) werden aufeinander gestapelt in das Se
 
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/zusammwnbau%20sensorstation.jpg)
 
-Distanzstück "44_Optional_Distanzstück.stl" auf die M8 Gewindestangen schrauben. Werden die Distanzstücke verwendet muss Gewindestange 150 mm (ohne 120 mm) lang sein .
+Distanzstück "44_Optional_Distanzstück.stl" auf die M8 Gewindestangen schrauben. Werden die Distanzstücke verwendet muss Gewindestange 120 mm (ohne 115 mm) lang sein .
 ![alt text](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions/blob/master/optional.JPG)
 
 Das Distanzstück soll die Montage bzw. Demontage erleichtern
