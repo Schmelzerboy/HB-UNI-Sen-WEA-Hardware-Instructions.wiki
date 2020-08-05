@@ -67,6 +67,7 @@ https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-D
 
 ## Glasschale:
 - 1 mal 80 mm Uhrglasschale / Borosilikatglas
+
 https://www.ebay.de/itm/Uhrglasschale-verschieden-Gr%C3%B6%C3%9Fen-Rand-verschmolzen-Neu/131104217652?ssPageName=STRK%3AMEBIDX%3AIT&var=430269643326&_trksid=p2057872.m2749.l2649
 
 
