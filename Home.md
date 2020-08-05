@@ -66,7 +66,10 @@ https://www.ebay.at/itm/Stellring-Stellringe-DIN705-Edelstahl-mit-Gewindestift-D
 - Silberdraht https://www.amazon.de/efco-22-220-08-Silberdraht/dp/B0043DXIA4/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=silberdraht&qid=1574100554&sr=8-7
 
 ## Sonstiges:
-- 1 mal Glasdeckel Einmachglas Aussendurchmesser 110 mm / Durchlassöffnung unten 78 mm
+-1 mal 80 mm Uhrglasschale / Borosilikatglas
+https://www.ebay.de/itm/Uhrglasschale-verschieden-Gr%C3%B6%C3%9Fen-Rand-verschmolzen-Neu/131104217652?ssPageName=STRK%3AMEBIDX%3AIT&var=430269643326&_trksid=p2057872.m2749.l2649
+
+
 
 ## Muttern VA:
 - 30 mal M6 Muttern VA DIN 934 / ISO 4032
